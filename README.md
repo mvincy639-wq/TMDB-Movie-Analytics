@@ -181,17 +181,17 @@ SQL-based movie analysis.
 
 🛠️ **Technologies and Tools Used**
 
-Technology	    Purpose
-Python	        Programming language
-Pandas	        Data cleaning and manipulation
-NumPy	          Numerical operations
-Matplotlib	    Data visualization
-Seaborn	        Statistical visualization
-SQL	            Database querying and analysis
-SQLite        	Database management
-Google Colab	  Data cleaning and analysis
-Streamlit	      Interactive dashboard
-GitHub        	Project version control and documentation
+Technology	            Purpose
+Python	                Programming language
+Pandas	                Data cleaning and manipulation
+NumPy	                  Numerical operations
+Matplotlib	            Data visualization
+Seaborn	                Statistical visualization
+SQL	                    Database querying and analysis
+SQLite                	Database management
+Google Colab	          Data cleaning and analysis
+Streamlit	              Interactive dashboard
+GitHub                	Project version control and documentation
 
 
 **🔄 Project Workflow**
