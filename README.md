@@ -1,4 +1,4 @@
-**🎬 Project 1 – TMDB Movie Analytics Project**
+<img width="485" height="267" alt="image" src="https://github.com/user-attachments/assets/77d3c15f-2a36-44b2-9791-c98f936690fd" />**🎬 Project 1 – TMDB Movie Analytics Project**
 
 📌 Project Overview
 
